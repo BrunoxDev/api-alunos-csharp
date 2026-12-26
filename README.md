@@ -3,7 +3,7 @@
 ![Capa do projeto](capa.svg)
 
 
-> Projeto de portfólio de **Bruno Henrique da Silva Magalhães (BrunoxDev)** — criado em 25/12/2026.
+> Projeto que desenvolvi para o meu portfólio — sou o **Bruno Henrique da Silva Magalhães (BrunoxDev)**.
 > Skill: **C#** · Nível: **avançado**
 
 ## O que é
@@ -18,6 +18,10 @@ WebApplication cria o servidor; MapGet/MapPost registram rotas; record Aluno mod
 
 Requer .NET SDK: `dotnet new web -o api && copie Program.cs && dotnet run`, depois acesse http://localhost:5000/alunos.
 
-## O que demonstra
+## Habilidades desenvolvidas
 
-APIs REST, JSON, rotas e códigos HTTP em C# moderno.
+Neste projeto, desenvolvi e pratiquei:
+
+- APIs REST com Minimal APIs do ASP.NET Core
+- Rotas, JSON e códigos de status HTTP
+- Modelagem de dados com records em C#
