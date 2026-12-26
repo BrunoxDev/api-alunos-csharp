@@ -1,0 +1,11 @@
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Http;
+using System.Collections.Generic;
+using System.Linq;
+var app = WebApplication.CreateBuilder(args).Build();
+var alunos = new List<Aluno>{ new(1,"Maria Silva","7A"), new(2,"João Santos","7A") };
+app.MapGet("/alunos", () => alunos);
+app.MapGet("/alunos/{id:int}", (int id) => alunos.FirstOrDefault(a=>a.Id==id) is { } a ? Results.Ok(a) : Results.NotFound());
+app.MapPost("/alunos", (Aluno novo) => { alunos.Add(novo); return Results.Created($"/alunos/{novo.Id}", novo); });
+app.Run();
+record Aluno(int Id, string Nome, string Turma);
